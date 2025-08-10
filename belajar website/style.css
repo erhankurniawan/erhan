@@ -1,0 +1,97 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: verdana;
+    margin: 0;
+    padding: 0;
+    background-color: #151925;
+    color: aliceblue;
+}
+.navbar {
+    position: fixed;
+    background-color: #1e293b;
+    width: 100%;
+    height: 60px;
+    color: aliceblue;
+}
+
+.logo {
+    float: left;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 50px;
+}
+.menu {
+   margin-left: 700px; 
+   padding-top: 2px;
+}
+
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 40px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    list-style: none;
+    display: inline-block;
+}
+.menu ul li a:hover {
+    color: #6482b3;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Profile Section */
+.profile-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.profile-section img {
+    width: 200px;
+    border-radius: 10px;
+}
+.profile-section .text {
+    flex: 1;
+    margin-right: 30px;
+}
+.nim {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e293b;
+}
+table, th, td {
+    border: 1px solid white;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Social Icons */
+.social-links img {
+    width: 30px;
+    margin-right: 10px;
+}
